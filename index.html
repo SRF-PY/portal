@@ -8,12 +8,17 @@
 <!--
   ============================================================
   ÚNICO LUGAR A EDITAR SI CAMBIA LA URL DEL PORTAL:
-  reemplazar las DOS apariciones de la URL de abajo (la del
-  meta refresh y la del script) por el link /exec actual del
-  proyecto "SRF - Portal de Formularios" en Apps Script.
+  reemplazar la URL dentro del <script> más abajo por el link
+  /exec actual del proyecto "SRF - Portal de Formularios".
+
+  A propósito NO hay <meta http-equiv="refresh"> acá: algunos
+  scrapers de preview (WhatsApp incluido) sí lo siguen, y al
+  intentar leer la página de destino (que pide login) terminan
+  sin poder armar el preview. Los scrapers no ejecutan
+  JavaScript, así que la redirección de más abajo (en <script>)
+  es invisible para ellos, pero redirige igual a las personas.
   ============================================================
 -->
-<meta http-equiv="refresh" content="0; url=https://script.google.com/a/macros/gsrcorp.net/s/AKfycbxV5_WclmI60nXymJN5ulJc3fday3tNe0EH6lSi6sP7-YXFeA0YDAEdMPee4LdtapHv8w/exec">
 
 <!-- Ícono de la pestaña del navegador (se ve durante el instante de redirección) -->
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
